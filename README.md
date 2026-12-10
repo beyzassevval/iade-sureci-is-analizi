@@ -14,12 +14,12 @@ Orta ölçekli, kurgusal bir giyim e-ticaret şirketinin elle yürütülen müş
 | 2 | [Mevcut durum (AS-IS) süreç modeli](docs/02-as-is-surec.md) | Kulvarlı süreç diyagramı, "iadem nerede?" akışı, adım süreleri |
 | 3 | [Darboğaz ve kök neden analizi](docs/03-kok-neden-analizi.md) | Darboğaz sıralaması, balık kılçığı, 5 Neden, 4 kök neden |
 | 4 | [Hedef durum (TO-BE) süreç modeli](docs/04-to-be-surec.md) | Otomasyon ve yapay zekâ noktaları işaretli süreç, onay kuralları, LLM tasarımı |
-| 5 | İş gereksinimleri dokümanı (BRD) | *Hazırlanıyor* |
+| 5 | [İş gereksinimleri dokümanı (BRD)](docs/05-brd.md) | İş kuralları, 22 fonksiyonel ve 13 fonksiyonel olmayan gereksinim (MoSCoW), riskler |
 | 6 | User story'ler ve kabul kriterleri | *Hazırlanıyor* |
 | 7 | Test senaryoları | *Hazırlanıyor* |
 | 8 | KPI'lar ve tahmini kazanım | *Hazırlanıyor* |
 
-Tüm sayısal varsayımlar: [varsayimlar.md](varsayimlar.md)
+Tüm sayısal varsayımlar: [varsayimlar.md](varsayimlar.md) · Kök neden → gereksinim → user story → test zinciri: [izlenebilirlik matrisi](docs/izlenebilirlik.md)
 
 ## Kullanılan yöntemler
 
