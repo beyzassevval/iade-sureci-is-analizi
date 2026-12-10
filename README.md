@@ -11,7 +11,7 @@ Orta ölçekli, kurgusal bir giyim e-ticaret şirketinin elle yürütülen müş
 | # | Bölüm | İçerik |
 |---|---|---|
 | 1 | [Paydaş analizi ve problem tanımı](docs/01-paydas-ve-problem.md) | Paydaş tablosu, güç/ilgi matrisi, problem bildirimi, kapsam |
-| 2 | Mevcut durum (AS-IS) süreç modeli | *Hazırlanıyor* |
+| 2 | [Mevcut durum (AS-IS) süreç modeli](docs/02-as-is-surec.md) | Kulvarlı süreç diyagramı, "iadem nerede?" akışı, adım süreleri |
 | 3 | Darboğaz ve kök neden analizi | *Hazırlanıyor* |
 | 4 | Hedef durum (TO-BE) süreç modeli | *Hazırlanıyor* |
 | 5 | İş gereksinimleri dokümanı (BRD) | *Hazırlanıyor* |
