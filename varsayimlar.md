@@ -53,6 +53,17 @@ Ekip kapasitesinin aylık 3.000 iadeyle tutarlı olduğunu göstermek için:
 | **Depo toplam** | | | | **10 dk → ≈ 500 saat/ay** (V13 ile uyumlu) |
 | Finans | Excel–sipariş karşılaştırma ve ödeme girişi | 2 dk | %100 | **2 dk → ≈ 100 saat/ay** (V14 ile uyumlu) |
 
+## Hedef süreç (TO-BE)
+
+Bu değerler tasarım varsayımıdır; pilot uygulamada doğrulanmalıdır.
+
+| Kod | Varsayım | Değer | Not |
+|---|---|---|---|
+| V18 | Otomatik onaylanan talep oranı | %80 | Kusurlu/hasarlı (%12), süre aşımı (~%3) ve LLM'in emin olmadığı (~%5) talepler istisna kuyruğuna düşer |
+| V19 | TO-BE'de e-postayla gelmeye devam eden talep oranı | %15 | Geri kalanı iade formundan gelir |
+| V20 | Finans onayı gerektiren ödeme eşiği | ≥ 5.000 TL veya aynı müşteriden 30 günde ≥ 3 iade | Şüpheli işlem kontrolü |
+| V21 | LLM güven eşiği | 0,80 | Altındaki talepler insana gider |
+
 ## İade nedenleri dağılımı
 
 | Neden | Oran |

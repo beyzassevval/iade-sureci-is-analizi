@@ -13,7 +13,7 @@ Orta ölçekli, kurgusal bir giyim e-ticaret şirketinin elle yürütülen müş
 | 1 | [Paydaş analizi ve problem tanımı](docs/01-paydas-ve-problem.md) | Paydaş tablosu, güç/ilgi matrisi, problem bildirimi, kapsam |
 | 2 | [Mevcut durum (AS-IS) süreç modeli](docs/02-as-is-surec.md) | Kulvarlı süreç diyagramı, "iadem nerede?" akışı, adım süreleri |
 | 3 | [Darboğaz ve kök neden analizi](docs/03-kok-neden-analizi.md) | Darboğaz sıralaması, balık kılçığı, 5 Neden, 4 kök neden |
-| 4 | Hedef durum (TO-BE) süreç modeli | *Hazırlanıyor* |
+| 4 | [Hedef durum (TO-BE) süreç modeli](docs/04-to-be-surec.md) | Otomasyon ve yapay zekâ noktaları işaretli süreç, onay kuralları, LLM tasarımı |
 | 5 | İş gereksinimleri dokümanı (BRD) | *Hazırlanıyor* |
 | 6 | User story'ler ve kabul kriterleri | *Hazırlanıyor* |
 | 7 | Test senaryoları | *Hazırlanıyor* |
