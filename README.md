@@ -1,0 +1,28 @@
+# E-Ticaret İade Süreci: İş Analizi Vaka Çalışması
+
+Orta ölçekli, kurgusal bir giyim e-ticaret şirketinin elle yürütülen müşteri iade sürecini analiz eden ve yapay zekâ ile otomasyon destekli bir hedef süreç öneren iş analizi çalışması.
+
+## Problem
+
+İade talepleri e-postayla geliyor, Excel'e elle işleniyor ve depoyla yazışılarak takip ediliyor. Bir iade **7–10 günde** sonuçlanıyor, müşterilerin yarıdan fazlası "iadem nerede?" diye soruyor ve müşteri hizmetleri mesaisinin büyük kısmı tekrarlayan işlere gidiyor.
+
+## İçindekiler
+
+| # | Bölüm | İçerik |
+|---|---|---|
+| 1 | [Paydaş analizi ve problem tanımı](docs/01-paydas-ve-problem.md) | Paydaş tablosu, güç/ilgi matrisi, problem bildirimi, kapsam |
+| 2 | Mevcut durum (AS-IS) süreç modeli | *Hazırlanıyor* |
+| 3 | Darboğaz ve kök neden analizi | *Hazırlanıyor* |
+| 4 | Hedef durum (TO-BE) süreç modeli | *Hazırlanıyor* |
+| 5 | İş gereksinimleri dokümanı (BRD) | *Hazırlanıyor* |
+| 6 | User story'ler ve kabul kriterleri | *Hazırlanıyor* |
+| 7 | Test senaryoları | *Hazırlanıyor* |
+| 8 | KPI'lar ve tahmini kazanım | *Hazırlanıyor* |
+
+Tüm sayısal varsayımlar: [varsayimlar.md](varsayimlar.md)
+
+## Kullanılan yöntemler
+
+Paydaş analizi (güç/ilgi matrisi) · BPMN mantığında süreç modelleme (Mermaid) · Kök neden analizi · BRD · Given/When/Then kabul kriterleri · KPI tanımlama
+
+> Bu çalışmadaki şirket ve tüm sayılar kurgusaldır; varsayımlar açıkça belirtilmiştir.
