@@ -21,8 +21,8 @@ Talepten para iadesine kadar geçen süre **7–10 gündür**.
 | # | Paydaş | Rolü | Süreçteki beklentisi / acısı | Etki (güç) | İlgi |
 |---|---|---|---|---|---|
 | P1 | **Müşteri** | İade talebini başlatır, ürünü gönderir | Parasını hızlı almak, ne olduğunu bilmek. Bugün belirsizlik yaşıyor ve tekrar tekrar soru sormak zorunda kalıyor. | Orta (dolaylı: yorumlar, tekrar alışveriş) | Yüksek |
-| P2 | **Müşteri hizmetleri ekibi** (4 kişi) | Talepleri okur, sınıflandırır, Excel'e işler, müşteriyle yazışır | Mesainin ~%60'ı tekrarlayan iade işleriyle geçiyor; "iadem nerede?" e-postaları iş yükünü katlıyor. | Orta | Yüksek |
-| P3 | **Depo iade kabul** (2 kişi) | Gelen ürünü kontrol eder, durumunu bildirir | Hangi paketin geleceğini önceden bilmiyor; sonucu e-postayla bildirmek zaman alıyor. | Orta | Yüksek |
+| P2 | **Müşteri hizmetleri ekibi** (10 kişi) | Talepleri okur, sınıflandırır, Excel'e işler, müşteriyle yazışır | Mesainin ~%55'i tekrarlayan iade işleriyle geçiyor; "iadem nerede?" e-postaları iş yükünü katlıyor. | Orta | Yüksek |
+| P3 | **Depo iade kabul** (3 kişi) | Gelen ürünü kontrol eder, durumunu bildirir | Hangi paketin geleceğini önceden bilmiyor; sonucu e-postayla bildirmek zaman alıyor. | Orta | Yüksek |
 | P4 | **Finans** (1 kişi) | İade ödemesini yapar | Excel'deki hatalı veya eksik satırlar yüzünden ödeme öncesi kontrol yapmak zorunda kalıyor. | Orta | Orta |
 | P5 | **E-ticaret operasyon müdürü** | Proje sponsoru, bütçe ve öncelik kararı verir | Maliyeti düşürmek, müşteri memnuniyetini artırmak, yasal süreleri riske atmamak. | **Yüksek** | **Yüksek** |
 | P6 | **Yazılım ekibi** | Çözümü geliştirir ve test eder | Net, test edilebilir gereksinimler. Mevcut sistemlerle (sipariş, ödeme, kargo) entegrasyon kapsamının belli olması. | Yüksek | Orta |
@@ -49,7 +49,7 @@ Talepten para iadesine kadar geçen süre **7–10 gündür**.
 |---|---|
 | **Problem** | Müşteri iade süreci e-posta, Excel ve departmanlar arası yazışmalarla elle yürütülüyor; süreç boyunca durum bilgisi tek bir yerde tutulmuyor. |
 | **Etkilenenler** | Müşteriler, müşteri hizmetleri, depo, finans |
-| **Etkisi** | • Talepten para iadesine 7–10 gün geçiyor.<br>• Taleplerin ~%55'inde müşteri en az bir kez "iadem nerede?" diye yazıyor; iade başına ortalama 4,5 e-posta.<br>• Müşteri hizmetleri mesaisinin ~%60'ı tekrarlayan iade işlerine gidiyor.<br>• Elle veri girişindeki ~%4 hata, yanlış veya geciken ödemelere yol açıyor.<br>• İade nedenleri yapılandırılmamış olduğundan ürün kaynaklı sorunlar tespit edilemiyor.<br>• Yoğun dönemlerde 14 günlük yasal iade süresinin aşılma riski var. |
+| **Etkisi** | • Talepten para iadesine 7–10 gün geçiyor.<br>• Taleplerin ~%55'inde müşteri en az bir kez "iadem nerede?" diye yazıyor; iade başına ortalama 4,5 e-posta.<br>• Müşteri hizmetleri mesaisinin ~%55'i (≈ 880 saat/ay) tekrarlayan iade işlerine gidiyor.<br>• Elle veri girişindeki ~%4 hata, yanlış veya geciken ödemelere yol açıyor.<br>• İade nedenleri yapılandırılmamış olduğundan ürün kaynaklı sorunlar tespit edilemiyor.<br>• Yoğun dönemlerde 14 günlük yasal iade süresinin aşılma riski var. |
 | **Başarılı bir çözüm** | İade talebini yapılandırılmış biçimde alır, rutin adımları otomatikleştirir, müşteriye durumu kendiliğinden bildirir ve ekibin yalnızca istisnai durumlarla ilgilenmesini sağlar. Böylece iade süresi ve elle yapılan iş belirgin biçimde azalır. |
 
 ### Taslak hedefler
@@ -60,7 +60,7 @@ Hedefler [Bölüm 8](08-kpi-ve-kazanim.md)'de KPI olarak ölçülebilir hale get
 |---|---|---|---|
 | H1 | İade süresini kısaltmak (depoya ulaşan paket → para iadesi) | Kargo hariç 5–7 gün | ≤ 2 iş günü |
 | H2 | "İadem nerede?" yazışmalarını azaltmak | Taleplerin %55'i | ≤ %15 |
-| H3 | Elle yapılan işi azaltmak | Müşteri hizmetleri mesaisinin ~%60'ı | ≤ %25 |
+| H3 | Elle yapılan işi azaltmak | Müşteri hizmetleri mesaisinin ~%55'i | ≤ %25 |
 | H4 | İade nedenlerini raporlanabilir hale getirmek | Serbest metin, rapor yok | Taleplerin %100'ü kategorize |
 
 ## 1.4 Kapsam

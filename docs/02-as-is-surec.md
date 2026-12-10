@@ -95,19 +95,19 @@ flowchart LR
 
 ## 2.4 Adım Süreleri
 
-Süreler tipik değerlerdir (bkz. [varsayımlar](../varsayimlar.md)). Süreç gün cinsinden ölçülür; dakika cinsinden "iş" süresi, gün cinsinden "bekleme" süresinin yanında çok küçük kalır.
+Süreler tipik değerlerdir; iş sürelerinin ekip kapasitesiyle tutarlılığı [varsayımlar](../varsayimlar.md) dosyasındaki "İade başına iş süreleri" tablosunda gösterilmiştir. Süreç gün cinsinden ölçülür; dakika cinsinden "iş" süresi, gün cinsinden "bekleme" süresinin yanında çok küçük kalır.
 
 | # | Adım | Kulvar | İş süresi | Bekleme süresi | Değer katıyor mu? |
 |---|---|---|---|---|---|
-| A | Talep e-posta kutusunda sırasını bekler | MH | — | 1 gün | Hayır |
-| B | Eksik bilgi döngüsü (taleplerin ~%35'i) | MH ↔ Müşteri | 5 dk | +1,5 gün | Hayır |
-| C | Teslim tarihini kontrol, Excel'e kayıt, iade kodu gönderimi | MH | 10 dk | — | Kısmen (kontrol gerekli, elle giriş gereksiz) |
+| A | Talep e-posta kutusunda sırasını bekler, sonra okunur | MH | 3 dk | 1 gün | Hayır |
+| B | Eksik bilgi döngüsü (taleplerin ~%35'i) | MH ↔ Müşteri | 4 dk | +1,5 gün | Hayır |
+| C | Teslim tarihini kontrol, Excel'e kayıt, iade kodu gönderimi | MH | 6 dk | — | Kısmen (kontrol gerekli, elle giriş gereksiz) |
 | D | Müşterinin kargoya vermesi + kargo | Müşteri / Kargo | — | 2,5 gün | Kapsam dışı |
-| E | Paketi talep ile eşleştirme | Depo | 10 dk | 1,5 gün | Hayır |
-| F | Ürün kontrolü | Depo | 10 dk | — | **Evet** |
-| G | Sonucun MH'ye, oradan finansa iletilmesi | Depo → MH → Finans | 5 dk | 1 gün | Hayır |
-| H | Toplu ödeme gününü bekleme + Excel'i elle karşılaştırma | Finans | 5 dk | 2 gün | Hayır |
-| I | Ödeme talimatı ve müşteriye bildirim | Finans / MH | 5 dk | — | **Evet** |
+| E | Paketi talep ile eşleştirme | Depo | 3 dk | 1,5 gün | Hayır |
+| F | Ürün kontrolü | Depo | 5 dk | — | **Evet** |
+| G | Sonucun MH'ye, oradan finansa iletilmesi | Depo → MH → Finans | 4 dk | 1 gün | Hayır |
+| H | Toplu ödeme gününü bekleme + Excel'i elle karşılaştırma | Finans | 2 dk | 2 gün | Hayır |
+| I | Ödeme talimatı ve müşteriye bildirim | Finans / MH | 2 dk | — | **Evet** |
 
 **Toplam süre:**
 
@@ -116,7 +116,7 @@ Süreler tipik değerlerdir (bkz. [varsayımlar](../varsayimlar.md)). Süreç g�
 | Eksik bilgi döngüsü olmayan talep (A+C+D+E+G+H) | ~8 gün |
 | Eksik bilgi döngüsü olan talep (+B) | ~9,5 gün |
 | Kargo hariç (şirketin kontrolündeki kısım) | **5,5–7 gün** |
-| Gerçekten değer katan iş süresi | **~1 saatten az** |
+| Toplam iş süresi (tüm ekipler, "iadem nerede?" hariç) | **~30 dakika** |
 
 > Bankanın ödemeyi müşterinin kartına yansıtma süresi (1–3 gün) sürecin dışında tutulmuştur.
 
@@ -133,7 +133,7 @@ Süreler tipik değerlerdir (bkz. [varsayımlar](../varsayimlar.md)). Süreç g�
 
 Bölüm 3'te analiz edilecek:
 
-1. Sürenin büyük kısmı **bekleme**: değer katan iş 1 saatten az, ama şirketin kontrolündeki süre 5,5–7 gün.
+1. Sürenin büyük kısmı **bekleme**: toplam iş süresi ~30 dakika, ama şirketin kontrolündeki süre 5,5–7 gün.
 2. **Dört departmanlar arası geçişin** her biri e-postayla yapılıyor ve her biri en az yarım gün gecikme ekliyor.
 3. **Excel tek doğru kaynak değil**: depo paketi eşleştiremiyor, finans satırları yeniden kontrol ediyor, MH müşteriye durum bildirmek için başkasına sormak zorunda kalıyor.
 4. **Müşteri durumu göremiyor**, bu yüzden "iadem nerede?" soruları ekibin iş yükünü artırıyor.

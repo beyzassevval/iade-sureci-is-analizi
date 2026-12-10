@@ -20,17 +20,38 @@ Bu vaka çalışması **kurgusaldır**. Aşağıdaki sayılar gerçek bir şirke
 | V7 | Talepten para iadesine uçtan uca süre | 7–10 gün | Problem tanımındaki gözlem |
 | V8 | Bu sürenin kargo kısmı | 2–3 gün | Şirketin doğrudan kontrolünde değil |
 | V9 | İade başına ortalama e-posta yazışması | 4,5 | Talep, bilgi isteme, onay, "iadem nerede?" soruları |
-| V10 | "İadem nerede?" e-postası oranı | Taleplerin %55'i en az bir kez soruyor | |
+| V10 | "İadem nerede?" e-postası oranı | Taleplerin %55'i en az bir kez soruyor | Soranlar ortalama 1,3 kez soruyor |
 | V11 | Excel'e elle veri girişi hata oranı | %4 | Yanlış sipariş no, tutar vb. |
 
 ## Ekip
 
 | Kod | Varsayım | Değer | Not |
 |---|---|---|---|
-| V12 | Müşteri hizmetleri (iadelerle ilgilenen) | 4 kişi | Mesainin ~%60'ı iade işleri |
-| V13 | Depo iade kabul | 2 kişi | |
-| V14 | Finans (iade ödemeleri) | 1 kişi, haftada 2 toplu ödeme | |
+| V12 | Müşteri hizmetleri | 10 kişi | Mesainin ~%55'i iade işleri (≈ 880 saat/ay) |
+| V13 | Depo iade kabul | 3 kişi, tam zamanlı | ≈ 480 saat/ay |
+| V14 | Finans (iade ödemeleri) | 1 kişi, mesainin ~%60'ı; haftada 2 toplu ödeme | ≈ 100 saat/ay |
 | V15 | Personel başı aylık işveren maliyeti | 60.000 TL | Yalnızca hesaplama amaçlı |
+| V16 | Aylık çalışma saati (kişi başı) | 160 saat | |
+| V17 | Ödeme altyapısı tekil (anlık) iadeye izin veriyor mu? | Evet | Toplu ödeme teknik kısıt değil, alışkanlık ve kontrol yükünden kaynaklanıyor (Bölüm 1, açık soru 3) |
+
+## İade başına iş süreleri (AS-IS)
+
+Ekip kapasitesinin aylık 3.000 iadeyle tutarlı olduğunu göstermek için:
+
+| Ekip | Adım | Süre | Sıklık | İade başına ortalama |
+|---|---|---|---|---|
+| MH | Talebi okuma, anlama | 3 dk | %100 | 3,0 dk |
+| MH | Eksik bilgi isteme ve takibi | 4 dk | %35 | 1,4 dk |
+| MH | Teslim tarihi kontrolü, Excel kaydı, iade kodu e-postası | 6 dk | %100 | 6,0 dk |
+| MH | Depo sonucunu Excel'e işleme, finansa iletme | 2 dk | %100 | 2,0 dk |
+| MH | Ödeme / red bildirimi | 2 dk | %100 | 2,0 dk |
+| MH | "İadem nerede?" sorusunu yanıtlama | 5 dk | %55 × 1,3 | 3,6 dk |
+| **MH toplam** | | | | **≈ 18 dk → 3.000 × 18 dk ≈ 900 saat/ay** (V12 ile uyumlu) |
+| Depo | Paketi talep ile eşleştirme | 3 dk | %100 | 3 dk |
+| Depo | Ürün kontrolü | 5 dk | %100 | 5 dk |
+| Depo | Sonucu e-postayla bildirme | 2 dk | %100 | 2 dk |
+| **Depo toplam** | | | | **10 dk → ≈ 500 saat/ay** (V13 ile uyumlu) |
+| Finans | Excel–sipariş karşılaştırma ve ödeme girişi | 2 dk | %100 | **2 dk → ≈ 100 saat/ay** (V14 ile uyumlu) |
 
 ## İade nedenleri dağılımı
 
