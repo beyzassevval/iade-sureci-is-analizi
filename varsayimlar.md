@@ -64,6 +64,18 @@ Bu değerler tasarım varsayımıdır; pilot uygulamada doğrulanmalıdır.
 | V20 | Finans onayı gerektiren ödeme eşiği | ≥ 5.000 TL veya aynı müşteriden 30 günde ≥ 3 iade | Şüpheli işlem kontrolü |
 | V21 | LLM güven eşiği | 0,80 | Altındaki talepler insana gider |
 
+## İade başına iş süreleri (TO-BE)
+
+Kazanım hesabında ([Bölüm 8](docs/08-kpi-ve-kazanim.md)) kullanılır. Pilot uygulamada ölçülerek güncellenmelidir.
+
+| Kod | Varsayım | Değer | Not |
+|---|---|---|---|
+| V22 | İstisna kuyruğundaki talep başına MH süresi | 10 dk | İnceleme, karar ve gerekirse müşteriyle iletişim. AS-IS'te bir talebin karara bağlanması da ≈ 10 dk sürüyor (okuma, eksik bilgi, kontrol ve kayıt); istisnalar daha karmaşık olsa da bilgiler artık tek ekranda geldiği için aynı süre varsayılmıştır |
+| V23 | Depoda "uygun değil" bulunan iade oranı | %5 | MH takibi talep başına 5 dk; depoda fotoğraf ve gerekçe için +2 dk |
+| V24 | TO-BE'de "iadem nerede?" diye soran müşteri oranı | %15 | H2 hedef değeri kullanılmıştır; soranlar ortalama 1,3 kez, soru başına 5 dk (AS-IS ile aynı) |
+| V25 | Depoda iade başına süre | 6,5 dk | Barkod okutma 0,5 dk + ürün kontrolü 5 dk (değişmez) + sonuç girişi 1 dk |
+| V26 | Finans onayına düşen ödeme oranı | %4 | Onay başına 5 dk; ayrıca otomatik ödemelerin günlük mutabakat kontrolü 15 dk × 22 iş günü |
+
 ## İade nedenleri dağılımı
 
 | Neden | Oran |

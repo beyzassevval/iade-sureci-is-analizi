@@ -17,7 +17,7 @@ Orta ölçekli, kurgusal bir giyim e-ticaret şirketinin elle yürütülen müş
 | 5 | [İş gereksinimleri dokümanı (BRD)](docs/05-brd.md) | İş kuralları, 22 fonksiyonel ve 13 fonksiyonel olmayan gereksinim (MoSCoW), riskler |
 | 6 | [User story'ler ve kabul kriterleri](docs/06-user-stories.md) | 10 story, olumsuz senaryolar dahil Given/When/Then, tamamlanma tanımı |
 | 7 | [Test senaryoları](docs/07-test-senaryolari.md) | Test stratejisi, 54 test senaryosu (sınır değer ve NFR dahil), LLM değerlendirme seti, uçtan uca senaryolar, açık sorular |
-| 8 | KPI'lar ve tahmini kazanım | *Hazırlanıyor* |
+| 8 | [KPI'lar ve tahmini kazanım](docs/08-kpi-ve-kazanim.md) | 8 hedef ve 5 koruma KPI'ı, ölçüm planı, üç senaryolu kapasite kazanımı |
 
 Tüm sayısal varsayımlar: [varsayimlar.md](varsayimlar.md) · Kök neden → gereksinim → user story → test zinciri: [izlenebilirlik matrisi](docs/izlenebilirlik.md)
 

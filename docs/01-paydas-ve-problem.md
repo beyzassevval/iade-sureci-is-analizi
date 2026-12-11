@@ -58,7 +58,7 @@ Hedefler [Bölüm 8](08-kpi-ve-kazanim.md)'de KPI olarak ölçülebilir hale get
 
 | # | Hedef | Bugün | Taslak hedef |
 |---|---|---|---|
-| H1 | İade süresini kısaltmak (depoya ulaşan paket → para iadesi) | Kargo hariç 5–7 gün | ≤ 2 iş günü |
+| H1 | İade süresini kısaltmak (depoya ulaşan paket → para iadesi) | ~4,5 gün ([Bölüm 2](02-as-is-surec.md#24-adım-süreleri): E+G+H) | ≤ 2 iş günü |
 | H2 | "İadem nerede?" yazışmalarını azaltmak | Taleplerin %55'i | ≤ %15 |
 | H3 | Elle yapılan işi azaltmak | Müşteri hizmetleri mesaisinin ~%55'i | ≤ %25 |
 | H4 | İade nedenlerini raporlanabilir hale getirmek | Serbest metin, rapor yok | Taleplerin %100'ü kategorize |
